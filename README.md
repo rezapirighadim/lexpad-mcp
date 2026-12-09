@@ -14,10 +14,11 @@ The server is hosted by Lexpad. There is nothing to install or run, and this rep
 | Transport | Streamable HTTP |
 | Sign-in | OAuth 2.1 with PKCE, on a Lexpad page |
 | MCP Registry name | `app.lexpad/lexpad` |
-| Tools | 18 |
+| Tools | 21 |
 | Prompts | 3 |
-| Price | Free on every Lexpad plan, within fair-use limits |
+| Price | Free to connect. Cards the assistant writes: Free, up to 10 a day (300 a month); Pro, up to 1,000 a day (30,000 a month). Details: https://lexpad.app/pricing |
 | Full guide | https://lexpad.app/features/assistants |
+| Directories | [ChatGPT Plugins Directory](https://chatgpt.com/plugins/plugin_asdk_app_6ac15aade0e8819181a05df59f14f4a3) · [Glama](https://glama.ai/mcp/connectors/app.lexpad/lexpad) · MCP Registry `app.lexpad/lexpad` |
 
 ## Connect
 
@@ -83,6 +84,9 @@ Tools that overwrite, remove or delete are marked destructive (`destructiveHint:
 | `set_retired` | Pauses a word, or brings it back into practice | Change | `words:write` |
 | `delete_word` | Deletes a word on every device | Destructive | `words:delete` |
 | `record_answer` | Records a practice answer. The word moves through the Leitner boxes and the answer counts for your day and streak | Change | `practice:write` |
+| `record_answers` | Records several practice answers in one call, with the same effect as `record_answer` for each | Change | `practice:write` |
+| `lexpad_help` | Answers questions about Lexpad itself (features, how-to, plans, prices, limits, platforms, privacy, what's new) from lexpad.app's own pages, with a link for each answer | Read | `words:read` |
+| `send_feedback` | Sends your own message to the Lexpad team, only after you say yes | Change | `words:write` |
 
 The assistant writes the meanings and examples itself. Requests from an assistant never call Lexpad's own AI.
 
